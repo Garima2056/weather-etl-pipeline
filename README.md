@@ -75,7 +75,16 @@ pytest
 ## Example output
 
 ```
-PASTE YOUR LOG OUTPUT HERE
+2026-12-02 15:20:05,467 | INFO | Pipeline started
+2026-12-02 15:20:05,558 | INFO | Extracting Rajkot
+2026-12-02 15:20:08,710 | INFO | Rajkot: 7 rows passed quality checks
+2026-12-02 15:20:08,723 | INFO | Extracting Mumbai
+2026-12-02 15:20:09,849 | INFO | Mumbai: 7 rows passed quality checks
+2026-12-02 15:20:09,853 | INFO | Extracting Delhi
+2026-12-02 15:20:10,974 | INFO | Delhi: 7 rows passed quality checks
+2026-12-02 15:20:10,977 | INFO | Extracting Bangalore
+2026-12-02 15:20:13,018 | INFO | Bangalore: 7 rows passed quality checks
+2026-12-02 15:20:13,022 | INFO | Pipeline finished: 28 rows loaded
 ```
 
 ## Example queries
