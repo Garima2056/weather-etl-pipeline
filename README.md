@@ -10,7 +10,7 @@ flowchart LR
     B --> C[transform.py]
     C --> D[quality.py<br/>validation checks]
     D --> E[load.py]
-    B --> F[(raw_weather<br/>original JSON)]
+    E --> F[(raw_weather<br/>original JSON)]
     E --> G[(weather_daily<br/>clean rows)]
 ```
 
